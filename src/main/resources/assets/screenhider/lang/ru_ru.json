@@ -1,0 +1,9 @@
+{
+  "key.categories.screenhider": "Кнопки Screen hider",
+
+  "key.screenhider.close": "Закрыть игру",
+  "key.screenhider.hide_screen": "Спрятать экран",
+
+  "screenhider.configuration.holdtoshow" : "Зажать чтобы показать изображение"
+
+}

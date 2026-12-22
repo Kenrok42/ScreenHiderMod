@@ -1,0 +1,8 @@
+{
+  "key.categories.screenhider": "Screen hider mappings",
+
+  "key.screenhider.close": "Close the game",
+  "key.screenhider.hide_screen": "Hide the screen",
+
+  "screenhider.configuration.holdtoshow" : "Hold to show the image"
+}
