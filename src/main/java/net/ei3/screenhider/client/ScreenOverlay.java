@@ -1,7 +1,6 @@
 package net.ei3.screenhider.client;
 
 import com.mojang.blaze3d.platform.NativeImage;
-import net.ei3.screenhider.ScreenHider;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
