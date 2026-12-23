@@ -36,7 +36,7 @@ public class ClientEvents {
     @SubscribeEvent
     public static void onScreenKey(ScreenEvent.KeyPressed.Pre event) {
 
-        if (ModKeyMappings.HIDE_SCREEN.matches(event.getKeyCode(), event.getScanCode())) {
+        if (ModKeyMappings.HIDE_SCREEN.matches(event.getKeyEvent())) {
             if(Config.HOLD_TO_SHOW.get()) {
                 if(!OverlayState.visible)
                 {
@@ -48,13 +48,13 @@ public class ClientEvents {
                 ScreenOverlay.load();
             }
         }
-        if (ModKeyMappings.CLOSE.matches(event.getKeyCode(), event.getScanCode())) {
+        if (ModKeyMappings.CLOSE.matches(event.getKeyEvent())) {
             Minecraft.getInstance().stop();
         }
     }
     @SubscribeEvent
     public static void onScreenKeyReleased(ScreenEvent.KeyReleased.Pre event) {
-        if (Config.HOLD_TO_SHOW.get() && ModKeyMappings.HIDE_SCREEN.matches(event.getKeyCode(), event.getScanCode())) {
+        if (Config.HOLD_TO_SHOW.get() && ModKeyMappings.HIDE_SCREEN.matches(event.getKeyEvent())) {
             OverlayState.visible = false;
         }
     }
